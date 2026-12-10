@@ -1,6 +1,9 @@
 # Dataset
 *.csv
 
+# Modelli addestrati (si rigenerano eseguendo i notebook)
+models/
+
 # Mac
 .DS_store
 
@@ -212,3 +215,5 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+Progetto.pdf
