@@ -10,7 +10,7 @@ notebooks/02_knn.ipynb             2.3 modello 1: KNN
 notebooks/03_modello2.ipynb        2.3 modello 2
 notebooks/04_ensemble.ipynb        2.3 Voting + Bagging
 notebooks/05_valutazione.ipynb     2.4 metriche e grafici, 2.5 discussione
-notebooks/06_bonus.ipynb           2.6 SHAP / UMAP
+notebooks/06_bonus.ipynb           2.6 UMAP
 models/                  modelli salvati (joblib), non versionato
 ```
 
